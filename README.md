@@ -1,4 +1,4 @@
-# ParrotAI download
+# PET_AI download
 
 This repository contains the Windows download only. The application source is not published here.
 
